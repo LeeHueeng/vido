@@ -1,5 +1,7 @@
 # Vido
 
+[English](README.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [Español](README.es.md) | [Français](README.fr.md)
+
 Vido is a small personal Next.js app for generating short videos with the Gemini API and Veo 3.1.
 
 It is built for quick local use: paste a prompt or a structured scenario, optionally add reference images and forced instructions, then generate clips directly from the browser.
@@ -128,4 +130,3 @@ npm run dev
 npm run build
 npm run lint
 ```
-
