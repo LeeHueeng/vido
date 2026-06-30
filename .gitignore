@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env*.local
+.next
+node_modules
+out
+public/generated/*.mp4
+public/generated/*.json
